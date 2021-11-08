@@ -38,7 +38,7 @@ public class Lab3 {
         System.out.println("<Level 1>");
         String myPassword = "Million2";
         try{
-            System.out.printf("digesting %s--> %s\n", myPassword, shaTest(myPassword, "SHA1"));
+            System.out.printf("digesting %s --> %s\n", myPassword, shaTest(myPassword, "SHA1"));
         } catch(NoSuchAlgorithmException ex){
             System.out.print("Algorithm requested not found!");
             System.out.print(ex);
@@ -71,6 +71,7 @@ public class Lab3 {
         /********************** LEVEL 2 **********************/
         
         /********************** LEVEL 3 **********************/
+        //<Level 3>
         System.out.println("<Level 3>");
         try{
             //First generate a public/private key pair and let's print them

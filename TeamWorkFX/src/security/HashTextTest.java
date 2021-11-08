@@ -13,6 +13,7 @@ import java.security.NoSuchAlgorithmException;
  * @author jmdbo
  */
 public class HashTextTest {
+    // <Level 1>
     public static void main(String[] args){
         String myPassword = "Million2";
         try{
@@ -22,7 +23,7 @@ public class HashTextTest {
             System.out.print(e);
         }
     }
-    
+    // <Level 1>
     public static String shaTest(String input, String encodingAlgorithm) 
             throws NoSuchAlgorithmException {
         MessageDigest mDigest = MessageDigest.getInstance(encodingAlgorithm);

@@ -14,7 +14,7 @@ import java.security.NoSuchAlgorithmException;
  * @author jmdbo
  */
 public class HashFileTest {
-    
+    // <Level 2>
     public static void main(String[] args) {
         String hash = "97b2db1db24a26a029e58af95260e7bd8226accf4095b7326b7d1b41de5b5bbb";
         //String hash = "3cf8bed9fa02f7dbcc63af1d17848fc15ab556d929829e543435043135ce5aae";
@@ -35,7 +35,7 @@ public class HashFileTest {
         }
         
     }
-    
+    // <Level 2>
     public static boolean verifyChecksum(String file, String testChecksum)
             throws NoSuchAlgorithmException, IOException {
         MessageDigest md = MessageDigest.getInstance("SHA-256");
